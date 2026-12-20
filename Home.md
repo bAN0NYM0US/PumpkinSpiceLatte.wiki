@@ -1,36 +1,27 @@
-# PumpkinSpiceLatte (PSL)
+# PumpkinSpiceLatte (PSL) — short guides
 
-> **P**lay**S**tation **L**egacy — Guides, tools, emulation, softmods, and preservation notes for PS1, PS2, PS3, PSP, and PS Vita.
+> **P**lay**S**tation **L**egacy — short guides to emulating PS1/PS2/PSP and installing custom firmware on PS3/PS Vita hardware.
 
-**PumpkinSpiceLatte** is a centralized knowledge base and toolkit for keeping classic PlayStation hardware and libraries alive — original consoles on modern displays, backups loaded from SD/SSD storage, and cycle-accurate emulators on modern computers, across five PlayStation generations.
+**PumpkinSpiceLatte** is a short, practical knowledge base for keeping classic PlayStation hardware and libraries alive: when each console came out, its OS/BIOS versions, how to set up RetroArch (exact files + core pros/cons), custom-firmware installs for PS3 and PS Vita, and which hardware revisions are worth hunting for.
 
 - Project page: https://bAN0NYM0US.github.io/PumpkinSpiceLatte/
 - Repository: https://github.com/bAN0NYM0US/PumpkinSpiceLatte
+- All-in-one release (file checklists + tool links): https://github.com/bAN0NYM0US/PumpkinSpiceLatte/releases/tag/all-in-one-v1
 
-## Platform coverage
+## Short guides
 
-| Console | Era | Storage / Media | Primary Focus Areas | Wiki | Full guide |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **PS1** | 1994 | CD-ROM / Memory Card | ODEs (xStation), MemCard PRO, CRT & scaler setup, CHD compression | [[PS1]] | [`PS1.md`](https://github.com/bAN0NYM0US/PumpkinSpiceLatte/blob/main/PS1.md) |
-| **PS2** | 2000 | DVD / CD / HDD | FreeMcBoot (FMCB), OPL, MX4SIO, internal HDD/SSD, GSM video modes | [[PS2]] | [`PS2.md`](https://github.com/bAN0NYM0US/PumpkinSpiceLatte/blob/main/PS2.md) |
-| **PS3** | 2006 | Blu-ray / SATA | CFW vs. HEN, webMAN MOD, fan curves, thermal maintenance, ISO management | [[PS3]] | [`PS3.md`](https://github.com/bAN0NYM0US/PumpkinSpiceLatte/blob/main/PS3.md) |
-| **PSP** | 2004 | UMD / Memory Stick | ARK-4 / PRO CFW, Memory Stick Pro Duo microSD adapters, UMD dumping | [[PSP]] | [`PSP.md`](https://github.com/bAN0NYM0US/PumpkinSpiceLatte/blob/main/PSP.md) |
-| **PS Vita** | 2011 | Vita Card / Proprietary | HENkaku / Ensō, SD2Vita, Adrenaline (native PSP/PS1), PKGj / VitaShell | [[PSV]] | [`PSV.md`](https://github.com/bAN0NYM0US/PumpkinSpiceLatte/blob/main/PSV.md) |
+| Console | Released | OS / BIOS | RetroArch core | Custom firmware | Wiki | Full guide |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **PS1** | 1994 | BIOS chip (SCPH‑550x v3.0 recommended) | Beetle PSX / HW, SwanStation | Unirom softmod (brief) | [[PS1]] | [`PS1.md`](https://github.com/bAN0NYM0US/PumpkinSpiceLatte/blob/main/PS1.md) |
+| **PS2** | 2000 | BIOS chip per revision | PCSX2 | FreeMcBoot/FHDB + OPL (brief) | [[PS2]] | [`PS2.md`](https://github.com/bAN0NYM0US/PumpkinSpiceLatte/blob/main/PS2.md) |
+| **PS3** | 2006 | Updatable firmware (PUP), late 4.8x–4.9x line | RPCS3 (standalone primary) | **Evilnat CFW / PS3HEN — full guide in [[PS3]]** | [[PS3]] | [`PS3.md`](https://github.com/bAN0NYM0US/PumpkinSpiceLatte/blob/main/PS3.md) |
+| **PSP** | 2004 | Updatable firmware, final 6.61 | PPSSPP | ARK‑4/PRO (brief) | [[PSP]] | [`PSP.md`](https://github.com/bAN0NYM0US/PumpkinSpiceLatte/blob/main/PSP.md) |
+| **PS Vita** | 2011 | Updatable firmware, final 3.74 | Vita3K standalone (no RA core) | **HENkaku/Enso — full guide in [[PSV]]** | [[PSV]] | [`PSV.md`](https://github.com/bAN0NYM0US/PumpkinSpiceLatte/blob/main/PSV.md) |
 
-Each full guide in the repository follows the same structure: introduction, history, hardware specifications, console revisions, regional differences, BIOS/firmware explained, emulators with a comparison and recommendations, game disc/file formats, useful resources, and preservation notes. The wiki pages above are the quick reference; the repo guides are the deep dive.
+Each short guide covers: release date, OS/BIOS versions, RetroArch files-you-need checklist + core pros/cons, and links to official tools. PS3/PSV guides additionally cover which model numbers to buy (CECH‑25xx / CECHA‑B and PCH‑1000 vs PCH‑2000) and step-by-step CFW/HEN installs with the common tools (Evilnat, webMAN MOD; HENkaku, Ensō, VitaShell, SD2Vita, PKGj).
 
-## Emulation picks at a glance
-
-| Console | Best overall (per its guide) |
-| :--- | :--- |
-| PS1 | DuckStation |
-| PS2 | PCSX2 (see the PS2 guide's emulator section: PCSX2, RetroArch, Play!) |
-| PS3 | RPCS3 |
-| PSP | PPSSPP |
-| PS Vita | Vita3K |
+BIOS and Sony firmware files are never bundled — dump/download your own from your hardware or Sony's official support pages. See [[PS1]] etc. for per-console details.
 
 ## Legal & disclaimer
 
 PumpkinSpiceLatte documents preservation of media you own — dumping, verifying, and organizing your own legally-owned discs and cards, and configuring the hardware and emulators to use them. It is an independent documentation project, not affiliated with Sony Interactive Entertainment; PlayStation is a trademark of Sony. Respect applicable law in your jurisdiction.
-
-See the [README](https://github.com/bAN0NYM0US/PumpkinSpiceLatte#readme) for the roadmap and full disclaimer.
